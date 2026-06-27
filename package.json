@@ -1,0 +1,16 @@
+{
+  "name": "insta-store",
+  "version": "1.0.0",
+  "description": "Instagram followers and likes store",
+  "scripts": {
+    "build": "echo 'Static HTML site - no build needed'",
+    "dev": "echo 'Open index.html in browser'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": ["instagram", "followers", "likes"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
